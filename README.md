@@ -5,11 +5,11 @@ Tracks which **Xcode versions are actually installed on [Blacksmith](https://bla
 ## Installed Xcode versions
 
 <!-- XCODE-LIST:START -->
-_Last checked: **2026-12-02 00:47 UTC** — runner macOS 26.3 (25D125)_
+_Last checked: **2026-12-03 05:57 UTC** — runner macOS 26.3 (25D125)_
 
 | Xcode | Build | Path | Default |
 | --- | --- | --- | :---: |
-| 27.2 | `27B52` | `/Applications/Xcode_27.2.app` |  |
+| 27.2 | `27B48` | `/Applications/Xcode_27.2_Release_Candidate.app` |  |
 | 27.1 | `27A9275` | `/Applications/Xcode_27.1.app` |  |
 | 27.0 | `27A266a` | `/Applications/Xcode_27.app` |  |
 | 27.0 | `27A266a` | `/Applications/Xcode_27_Release_Candidate.app` |  |
