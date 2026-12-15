@@ -2,7 +2,7 @@ name: Check Blacksmith Xcode versions
 
 on:
   schedule:
-    - cron: "0 6 * * *" # daily at 06:00 UTC
+    - cron: "0 6 * * *"
   workflow_dispatch:
 
 permissions:
@@ -14,7 +14,7 @@ concurrency:
 
 jobs:
   check:
-    runs-on: blacksmith-6vcpu-macos-latest
+    runs-on: blacksmith-6vcpu-macos-27
     steps:
       - uses: actions/checkout@v6
 
@@ -32,7 +32,6 @@ jobs:
           import re, os, pathlib
 
           def versions(text):
-              # pull the version number from each markdown table row: "| 26.5 | ..."
               return {m.group(1) for m in re.finditer(r"^\|\s*([0-9][0-9.]*)\s*\|", text, re.M)}
 
           readme = pathlib.Path("README.md")
@@ -76,11 +75,10 @@ jobs:
         run: |
           DATE="$(date -u '+%Y-%m-%d')"
           TAG="$DATE"
-          # avoid tag collisions if more than one new version lands on the same day
           if gh release view "$TAG" >/dev/null 2>&1; then
             TAG="$DATE-${{ github.run_number }}"
           fi
-          NOTES="New Xcode version(s) detected on \`blacksmith-6vcpu-macos-latest\`:
+          NOTES="New Xcode version(s) detected on \`blacksmith-6vcpu-macos-27\`:
 
           ${{ steps.inject.outputs.added }}
 
