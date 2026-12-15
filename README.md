@@ -5,15 +5,15 @@ Tracks which **Xcode versions are actually installed on [Blacksmith](https://bla
 ## Installed Xcode versions
 
 <!-- XCODE-LIST:START -->
-_Last checked: **2026-12-15 11:01 UTC** — runner macOS 27.0 (26A428)_
+_Last checked: **2026-12-15 11:08 UTC** · runner macOS 27.0 (26A428)_
 
 | Xcode | Build | Path | Default |
 | --- | --- | --- | :---: |
 | 27.2 | `27B52` | `/Applications/Xcode_27.2.app` |  |
-| 27.1 | `27A9275` | `/Applications/Xcode_27.1.app` |  |
+| 27.1 | `27A9275` | `/Applications/Xcode_27.1.app` | ✅ |
 | 27.0 | `27A266a` | `/Applications/Xcode_27.app` |  |
 
-> ✅ marks the default toolchain selected by `xcode-select` (what a plain `xcodebuild` uses).
+> ✅ marks the default toolchain selected by `xcode-select` (what a plain `xcodebuild` uses). `xcode-select -p` on this runner: `/Volumes/XC271/Xcode_27.1.app/Contents/Developer`
 <!-- XCODE-LIST:END -->
 
 ## Why this exists
