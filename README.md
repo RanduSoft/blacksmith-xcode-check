@@ -5,7 +5,7 @@ Tracks which **Xcode versions are actually installed on [Blacksmith](https://bla
 ## Installed Xcode versions
 
 <!-- XCODE-LIST:START -->
-_Last checked: **2026-12-22 13:14 UTC** · runner macOS 27.0 (26A428)_
+_Last checked: **2026-12-23 12:55 UTC** · runner macOS 27.0 (26A428)_
 
 | Xcode | Build | Path | Default |
 | --- | --- | --- | :---: |
